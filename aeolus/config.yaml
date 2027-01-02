@@ -2,7 +2,7 @@
 # release's own, unchanged: run.sh reads the options and starts it.
 name: Aeolus Wi-Fi Manager
 # Stamped with the release by deploy/homeassistant/make.sh.
-version: "0.458.1"
+version: "0.459.1"
 slug: aeolus
 description: Different brands. One managed Wi-Fi network. A self-hosted manager for OpenWrt access points.
 url: https://github.com/WiFiGUY512/aeolus
